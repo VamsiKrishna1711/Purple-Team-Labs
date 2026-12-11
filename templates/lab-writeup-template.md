@@ -1,27 +1,19 @@
-# [Topic]: detection engineering
+# [Investigation title]
 
-**Status:** [Training progress; separate from validation status]
+**Finding.** [State the observed behavior, the source of the evidence and any open impact question.]
 
-## What I learned
+## Environment
 
-Summarize independently in your own words. Do not reproduce course objectives or instructions.
+[Explain where the action occurred and how telemetry reached the analyst. Link to the portfolio architecture or draw the data flow if it differs.]
 
-## Telemetry and investigation
+## Investigation
 
-Describe generic data sources, relevant fields and how you assess impact. Use only synthetic records or independently created examples.
+[Walk through the baseline, observed event and matching detection. Put a captioned, redacted screenshot beside the claim it supports. Keep screenshots in evidence/ and strip metadata before publication.]
 
-## Detection design
+## Triage and remediation
 
-Include original rules only. Document dependencies, testing status, false positives and limitations.
+[Describe what would confirm impact and which control addresses the behavior.]
 
-## Remediation
+## Detection and validation
 
-Explain preventive controls and verification steps.
-
-## Publication checklist
-
-- [ ] No provider screenshots, PDFs, manuals, exam content or copied rules.
-- [ ] No private IP addresses, hostnames, account identifiers, tokens or credentials.
-- [ ] No exact provider endpoints or real event records.
-- [ ] Independent examples clearly marked as tested or untested.
-- [ ] Review staged Git files and provider terms before publishing.
+[Link original examples under rules/ and record expected and observed results in validation.md. Label pending tests explicitly.]
