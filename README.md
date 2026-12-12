@@ -4,9 +4,11 @@ I investigate what defenders can see during authorized security exercises. Each 
 
 **Start with [Directory traversal](01-web-exploitation/1.1-directory-traversal/README.md).** A web request for a Linux account file returned HTTP 200. Wazuh classified the request as a traversal attempt. The case follows the recorded event back to its rule and examines what would establish whether the application actually returned the file.
 
+**Follow up with [Encoded directory traversal](01-web-exploitation/1.2-encoded-directory-traversal/README.md).** The second investigation uses the response body to confirm file disclosure and follows the encoded request from an archived event to a Wazuh alert on replay.
+
 ## Lab architecture
 
-The first case has two visibility paths. The web access log supplies the event opened in Elastic. The network side shows the IDS policy available for inspecting HTTP traffic.
+Both web cases have two visibility paths. The web access log supplies the event opened in Elastic. The network side shows the IDS policy available for inspecting HTTP traffic.
 
 ```mermaid
 flowchart TD
@@ -24,11 +26,11 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 
 | Track | Evidence to look for | Published cases |
 | --- | --- | --- |
-| [Web](01-web-exploitation/README.md) | HTTP requests, web access logs and application-layer detections. | [Directory traversal](01-web-exploitation/1.1-directory-traversal/README.md) |
+| [Web](01-web-exploitation/README.md) | HTTP requests, web access logs and application-layer detections. | [Directory traversal](01-web-exploitation/1.1-directory-traversal/README.md) · [Encoded directory traversal](01-web-exploitation/1.2-encoded-directory-traversal/README.md) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | Planned |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | Planned |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-One of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Two of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
