@@ -2,13 +2,17 @@
 
 I investigate what defenders can see during authorized security exercises. Each case connects a user action to the telemetry it leaves behind and explains how far that evidence supports a conclusion.
 
-**Start with [Directory traversal](01-web-exploitation/1.1-directory-traversal/README.md).** A web request for a Linux account file returned HTTP 200. Wazuh classified the request as a traversal attempt. The case follows the recorded event back to its rule and examines what would establish whether the application actually returned the file.
+## Web investigations
 
-**Follow up with [Encoded directory traversal](01-web-exploitation/1.2-encoded-directory-traversal/README.md).** The second investigation uses the response body to confirm file disclosure and follows the encoded request from an archived event to a Wazuh alert on replay.
+| Case | Question | Finding |
+| --- | --- | --- |
+| [1.1 · Directory traversal](01-web-exploitation/1.1-directory-traversal/README.md) | Did the request expose a file? | Wazuh identified the attempt. HTTP 200 alone left the impact open. |
+| [1.2 · Encoded traversal](01-web-exploitation/1.2-encoded-directory-traversal/README.md) | What did the application return? | The response confirmed file disclosure. Wazuh alerted on replay. |
+| [1.3 · PHP wrappers](01-web-exploitation/1.3-php-wrappers/README.md) | What do two alert hits establish? | Burp decoded HTML from the response. The matching rule still needs verification. |
 
 ## Lab architecture
 
-Both web cases have two visibility paths. The web access log supplies the event opened in Elastic. The network side shows the IDS policy available for inspecting HTTP traffic.
+The web cases have two visibility paths. The web access log supplies the event opened in Elastic. The network side shows the IDS policy available for inspecting HTTP traffic.
 
 ```mermaid
 flowchart TD
@@ -22,15 +26,15 @@ flowchart TD
 
 Solid arrows trace the application logging path. Dotted arrows show the logical scope of the IDS policy. Sensor placement and a matching network alert are unverified.
 
-## Investigations
+## All tracks
 
 | Track | Evidence to look for | Published cases |
 | --- | --- | --- |
-| [Web](01-web-exploitation/README.md) | HTTP requests, web access logs and application-layer detections. | [Directory traversal](01-web-exploitation/1.1-directory-traversal/README.md) · [Encoded directory traversal](01-web-exploitation/1.2-encoded-directory-traversal/README.md) |
+| [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [3 investigations](#web-investigations) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | Planned |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | Planned |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Two of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Three of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
