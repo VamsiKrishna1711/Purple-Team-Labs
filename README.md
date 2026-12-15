@@ -13,7 +13,13 @@ I investigate what defenders can see during authorized security exercises. Each 
 | [1.5 · UNION-based SQL injection](01-web-exploitation/1.5-union-based-sqli/README.md) | Which responses exposed data? | The search page displayed database metadata and lab account records. Elastic returned nine archived events. |
 | [1.6 · sqlmap detection](01-web-exploitation/1.6-sqlmap-detection/README.md) | Did the alert timeline match the lab run? | Both Wazuh views peaked around 21:45. Different search windows prevent a coverage estimate. |
 
-## Lab architecture
+## Network investigations
+
+| Case | Question | Finding |
+| --- | --- | --- |
+| [2.1 · Nmap detection](02-network-exploitation/2.1-nmap-detection/README.md) | What explains the two bursts in Arkime? | The lab client contacted many ports on one host. The IDS policy was enabled, but a matching alert remains unverified. |
+
+## Web lab architecture
 
 The web cases follow access logs into Elastic. Exercises 1.1–1.3 and 1.5 also examine network IDS policies. Exercise 1.4 focuses on the login response and the web access log. Exercise 1.6 compares archived events with alert records.
 
@@ -34,10 +40,10 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | Track | Evidence to look for | Published cases |
 | --- | --- | --- |
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
-| [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | Planned |
+| [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [1 investigation](#network-investigations) |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | Planned |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Six of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Seven of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
