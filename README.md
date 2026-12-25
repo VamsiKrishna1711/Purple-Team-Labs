@@ -18,6 +18,7 @@ I investigate what defenders can see during authorized security exercises. Each 
 | Case | Question | Finding |
 | --- | --- | --- |
 | [2.1 · Nmap detection](02-network-exploitation/2.1-nmap-detection/README.md) | What explains the two bursts in Arkime? | The lab client contacted many ports on one host. The IDS policy was enabled, but a matching alert remains unverified. |
+| [2.2 · Enum4linux detection](02-network-exploitation/2.2-enum4linux-detection/README.md) | Which of the 59 sessions fit the lab run? | One client started four pairs of TCP sessions on ports 139 and 445. The two visible UDP sessions came from another client. |
 
 ## Web lab architecture
 
@@ -40,10 +41,10 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | Track | Evidence to look for | Published cases |
 | --- | --- | --- |
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
-| [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [1 investigation](#network-investigations) |
+| [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [2 investigations](#network-investigations) |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | Planned |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Seven of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Eight of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
