@@ -21,6 +21,7 @@ I investigate what defenders can see during authorized security exercises. Each 
 | [2.2 · Enum4linux detection](02-network-exploitation/2.2-enum4linux-detection/README.md) | Which of the 59 sessions fit the lab run? | One client started four pairs of TCP sessions on ports 139 and 445. The two visible UDP sessions came from another client. |
 | [2.3 · FTP brute force detection](02-network-exploitation/2.3-ftp-brute-forcing/README.md) | Did five FTP sessions mean five failed logins? | The console showed one rejection. Two sessions carried no data, and the IDS threshold counted matching packets. |
 | [2.4 · SSH brute force detection](02-network-exploitation/2.4-ssh-brute-forcing/README.md) | Why did two login failures produce three TCP sessions and one Wazuh hit? | The first session carried no data. The final session shared a source port with the archived failure, though the raw and indexed dates differed. |
+| [2.5 · Telnet brute force detection](02-network-exploitation/2.5-telnet-brute-forcing/README.md) | Did both hosts reject passwords? | The client could not connect to Host A and reported two incorrect logins on Host B. Wazuh recorded connections only. |
 
 ## Web lab architecture
 
@@ -43,10 +44,10 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | Track | Evidence to look for | Published cases |
 | --- | --- | --- |
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
-| [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [4 investigations](#network-investigations) |
+| [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [5 investigations](#network-investigations) |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | Planned |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Ten of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Eleven of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
