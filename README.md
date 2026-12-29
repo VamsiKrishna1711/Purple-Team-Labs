@@ -25,6 +25,12 @@ I investigate what defenders can see during authorized security exercises. Each 
 | [2.6 · VNC brute force detection](02-network-exploitation/2.6-vnc-brute-forcing/README.md) | Did the client reach authentication? | Arkime captured two packets with zero data bytes. All four Wazuh hits belonged to other hosts. |
 | [2.7 · MySQL exploitation](02-network-exploitation/2.7-mysql-exploitation/README.md) | Did the traffic reach MySQL authentication? | Arkime showed two sessions in one view and three in another. Both recorded zero application bytes. |
 
+## Host investigations
+
+| Case | Question | Finding |
+| --- | --- | --- |
+| [3.1 · winPEAS detection](03-host-exploitation/3.1-winpeas-detection/README.md) | What tied a registry read to winPEAS? | PowerShell logged the script path. The collected file matched the Windows hash. A live alert remains unverified. |
+
 ## Web lab architecture
 
 The web cases follow access logs into Elastic. Exercises 1.1–1.3 and 1.5 also examine network IDS policies. Exercise 1.4 focuses on the login response and the web access log. Exercise 1.6 compares archived events with alert records.
@@ -47,9 +53,9 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | --- | --- | --- |
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [7 investigations](#network-investigations) |
-| [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | Planned |
+| [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [1 investigation](#host-investigations) |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Thirteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Fourteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
