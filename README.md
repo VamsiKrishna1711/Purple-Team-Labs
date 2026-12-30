@@ -31,6 +31,7 @@ I investigate what defenders can see during authorized security exercises. Each 
 | --- | --- | --- |
 | [3.1 · winPEAS detection](03-host-exploitation/3.1-winpeas-detection/README.md) | What tied a registry read to winPEAS? | PowerShell logged the script path. The collected file matched the Windows hash. A live alert remains unverified. |
 | [3.2 · Linux SUID detection](03-host-exploitation/3.2-suid-detection/README.md) | Did effective UID 0 prove a compromise? | The password utility behaved as expected. A separate root-owned SUID file was writable by everyone. |
+| [3.3 · Writable service executable](03-host-exploitation/3.3-writable-service-executable/README.md) | Did the service change lead to a SYSTEM shell? | Windows accepted the change. Arkime recorded 15 SYNs with no captured reply. A shell remains unconfirmed. |
 
 ## Web lab architecture
 
@@ -54,9 +55,9 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | --- | --- | --- |
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [7 investigations](#network-investigations) |
-| [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [2 investigations](#host-investigations) |
+| [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [3 investigations](#host-investigations) |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Fifteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Sixteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
