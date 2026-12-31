@@ -34,6 +34,7 @@ I investigate what defenders can see during authorized security exercises. Each 
 | [3.3 · Writable service executable](03-host-exploitation/3.3-writable-service-executable/README.md) | Did the service change lead to a SYSTEM shell? | Windows accepted the change. Arkime recorded 15 SYNs with no captured reply. A shell remains unconfirmed. |
 | [3.4 · Unquoted service path](03-host-exploitation/3.4-unquoted-service-path/README.md) | Which process owned the connection after startup? | Windows started Updatetask. The highlighted TCP 443 connection belonged to Explorer, PID 696. |
 | [3.5 · Windows scheduled task](03-host-exploitation/3.5-windows-scheduled-task/README.md) | Did Task Scheduler launch the connected process? | The task pointed to a different directory. The connected Disk.exe ran from Downloads with Explorer as its parent. |
+| [3.6 · Linux scheduled task](03-host-exploitation/3.6-linux-scheduled-task/README.md) | Did cron launch the script I observed? | The shell and Bash ran as root with the scheduled path. The live rows left the shell's parent unidentified. |
 
 ## Web lab architecture
 
@@ -57,9 +58,9 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | --- | --- | --- |
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [7 investigations](#network-investigations) |
-| [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [5 investigations](#host-investigations) |
+| [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [6 investigations](#host-investigations) |
 | [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
 
-Eighteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Nineteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
