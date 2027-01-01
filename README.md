@@ -36,6 +36,12 @@ I investigate what defenders can see during authorized security exercises. Each 
 | [3.5 · Windows scheduled task](03-host-exploitation/3.5-windows-scheduled-task/README.md) | Did Task Scheduler launch the connected process? | The task pointed to a different directory. The connected Disk.exe ran from Downloads with Explorer as its parent. |
 | [3.6 · Linux scheduled task](03-host-exploitation/3.6-linux-scheduled-task/README.md) | Did cron launch the script I observed? | The shell and Bash ran as root with the scheduled path. The live rows left the shell's parent unidentified. |
 
+## Active Directory investigations
+
+| Case | Question | Finding |
+| --- | --- | --- |
+| [4.1 · WMI-based initial access](04-ad-exploitation/4.1-wmi-initial-access/README.md) | Which Windows logons matched the network traffic? | Four successful NTLM logons matched TCP 135 sessions by host pair, client port and time. The terminal returned the lab account. |
+
 ## Web lab architecture
 
 The web cases follow access logs into Elastic. Exercises 1.1–1.3 and 1.5 also examine network IDS policies. Exercise 1.4 focuses on the login response and the web access log. Exercise 1.6 compares archived events with alert records.
@@ -59,8 +65,8 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [7 investigations](#network-investigations) |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [6 investigations](#host-investigations) |
-| [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | Planned |
+| [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | [1 investigation](#active-directory-investigations) |
 
-Nineteen of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Twenty of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
