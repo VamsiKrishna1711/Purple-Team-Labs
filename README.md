@@ -41,6 +41,7 @@ I investigate what defenders can see during authorized security exercises. Each 
 | Case | Question | Finding |
 | --- | --- | --- |
 | [4.1 · WMI-based initial access](04-ad-exploitation/4.1-wmi-initial-access/README.md) | Which Windows logons matched the network traffic? | Four successful NTLM logons matched TCP 135 sessions by host pair, client port and time. The terminal returned the lab account. |
+| [4.2 · SMB-based initial access](04-ad-exploitation/4.2-smb-initial-access/README.md) | Which logons belonged to the SMB connections? | Four NTLM logons matched TCP 445 sessions. Client ports distinguished two logons just 45 milliseconds apart. |
 
 ## Web lab architecture
 
@@ -65,8 +66,8 @@ Solid arrows trace the application logging path. Dotted arrows show the logical 
 | [Web](01-web-exploitation/README.md) | HTTP requests, responses and access logs. | [6 investigations](#web-investigations) |
 | [Network](02-network-exploitation/README.md) | Network discovery and authentication activity across exposed services. | [7 investigations](#network-investigations) |
 | [Host](03-host-exploitation/README.md) | Windows and Linux process, privilege and task activity. | [6 investigations](#host-investigations) |
-| [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | [1 investigation](#active-directory-investigations) |
+| [Active Directory](04-ad-exploitation/README.md) | Domain authentication, identity changes and access across Windows hosts. | [2 investigations](#active-directory-investigations) |
 
-Twenty of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
+Twenty-one of 29 training exercises documented. Each published case keeps its evidence, detection examples and validation notes together.
 
 Vamsi Krishna (VK) · B.Tech CSE · Independent portfolio based on my CyberWarFare Labs CPTA V2 studies.
